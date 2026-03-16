@@ -1,278 +1,146 @@
-\# Nigerian Fintech Marketing Channel Analysis
+# 📊 Nigerian Fintech Marketing Channel Analysis
+### Google Ads vs Facebook Ads — Data Analyst Portfolio Project
 
-\## Google Ads vs Facebook Ads — Which Platform Should a Fintech Company Choose?
-
-
-
-!\[Dashboard Overview](dashboard\_overview.png)
-
-
-
-\---
-
-## ⚠️ Disclaimer
-> This is an **independent portfolio project** created for learning and demonstration purposes only.
-> 
-> - All data in this project is **100% synthetic** (artificially generated)
-> - This project is **not affiliated with, endorsed by, or commissioned by** any company
-> - No real company data, financials, or proprietary information was used
-> - Any resemblance to real campaign performance is purely coincidental
-> - This project was built to demonstrate data analysis skills using a Nigerian fintech context
+![Overview](dashboard_overview.png)
 
 ---
-```
 
-\## Project Overview
+> ⚠️ **Disclaimer:** This is an independent portfolio project using 100% synthetic data generated for learning purposes. It is not affiliated with, endorsed by, or commissioned by any company. No real company data was used.
 
-This is an end-to-end Data Analyst portfolio project analyzing 500 synthetic ad campaigns 
+---
 
-across 10 Nigerian industries and 12 months (January to December 2024).
+## 🎯 Objective
 
+Analyze 500 ad campaigns across Google and Facebook to answer one business question:
 
+**Which platform should a Nigerian fintech company invest their marketing budget in?**
 
-The goal is to answer one business question:
+---
 
-> \*\*Should a Nigerian fintech company invest their marketing budget in Google Ads or Facebook Ads?\*\*
+## 🛠️ Tools & Technologies
 
+| Tool | Purpose |
+|---|---|
+| Python | Data exploration, cleaning, EDA, metrics |
+| Pandas | Data manipulation and analysis |
+| Plotly | Interactive data visualizations |
+| MySQL Workbench | SQL analysis and querying |
+| Power BI | Interactive business dashboard |
+| Git & GitHub | Version control |
 
+---
 
-> Note: This is an independent portfolio project using synthetic data generated for 
+## 📁 Dataset
 
-> learning purposes. It is not affiliated with any company.
+| Property | Detail |
+|---|---|
+| Total Campaigns | 500 |
+| Platforms | Google Ads, Facebook Ads |
+| Industries | 10 Nigerian industries |
+| Time Period | January 2024 — December 2024 |
+| Total Columns | 20 |
+| Data Type | 100% Synthetic |
 
+**Industries covered:** Fintech, Banking, E-commerce, Healthcare, Education, Real Estate, Food & Beverage, Fashion, Travel, Telecoms
 
+---
 
-\---
+## 📂 Project Structure
 
+| File | Description |
+|---|---|
+| `google_vs_facebook_ads.xlsx` | Original synthetic dataset |
+| `google_vs_facebook_ads_CLEAN.xlsx` | Validated clean dataset |
+| `step1_explore.py` | Data exploration script |
+| `step2_clean.py` | Data cleaning and validation |
+| `step3_eda_plotly.py` | 10 Plotly EDA charts |
+| `step4_load_mysql.py` | Load dataset into MySQL |
+| `step4_queries.sql` | 23 SQL queries (Beginner to Advanced) |
+| `step5_metrics.py` | 8 key business metric calculations |
+| `step7_recommendation.py` | Final recommendation report |
+| `Moniepoint_Marketing_Analysis.pbix` | 3-page Power BI dashboard |
+| `Final_Recommendation.txt` | Written recommendation report |
 
+---
 
-\## Tools Used
+## 📊 Dashboard Preview
 
-\- \*\*Python\*\* — Data exploration, cleaning, EDA, metrics calculation
+### Page 1 — Overview
+![Overview](dashboard_overview.png)
 
-\- \*\*Pandas\*\* — Data manipulation
+### Page 2 — Deep Dive
+![Deep Dive](dashboard_deepdive.png)
 
-\- \*\*Plotly\*\* — Interactive charts
+### Page 3 — Recommendation
+![Recommendation](dashboard_recommendation.png)
 
-\- \*\*MySQL\*\* — SQL analysis (23 queries)
+---
 
-\- \*\*Power BI\*\* — Interactive dashboard
-
-\- \*\*Git\*\* — Version control
-
-
-
-\---
-
-
-
-\## Dataset
-
-\- 500 campaigns across Google and Facebook
-
-\- 10 Nigerian industries (Fintech, Banking, E-commerce, Healthcare etc.)
-
-\- 12 months of data (Jan 2024 — Dec 2024)
-
-\- 20 columns including Budget, CPM, CTR, Conversion Rate, CPA, ROI, ARPU, Profit
-
-
-
-\---
-
-
-
-\## Project Structure
-
-```
-
-nigerian-fintech-marketing-analysis/
-
-│
-
-├── google\_vs\_facebook\_ads.xlsx          # Original dataset
-
-├── google\_vs\_facebook\_ads\_CLEAN.xlsx    # Cleaned dataset
-
-│
-
-├── step1\_explore.py                     # Data exploration
-
-├── step2\_clean.py                       # Data cleaning
-
-├── step3\_eda.py                         # EDA (matplotlib)
-
-├── step3\_eda\_plotly.py                  # EDA (Plotly)
-
-├── step4\_load\_mysql.py                  # Load data into MySQL
-
-├── step4\_queries.sql                    # 23 SQL queries
-
-├── step5\_metrics.py                     # Key metric calculations
-
-├── step7\_recommendation.py             # Final recommendation
-
-│
-
-├── chart1\_total\_profit.png
-
-├── chart2\_avg\_roi.png
-
-├── chart3\_avg\_cpa.png
-
-├── chart4\_total\_customers.png
-
-├── chart5\_monthly\_trend.png
-
-├── chart6\_roi\_by\_industry.png
-
-├── chart7\_budget\_vs\_profit.png
-
-├── chart8\_roi\_distribution.png
-
-├── chart9\_avg\_arpu.png
-
-├── chart10\_correlation\_heatmap.png
-
-│
-
-├── Moniepoint\_Marketing\_Analysis.pbix   # Power BI dashboard
-
-├── dashboard\_overview.png              # Dashboard screenshot page 1
-
-├── dashboard\_deepdive.png              # Dashboard screenshot page 2
-
-├── dashboard\_recommendation.png       # Dashboard screenshot page 3
-
-│
-
-└── Final\_Recommendation.txt            # Final recommendation report
-
-```
-
-
-
-\---
-
-
-
-\## Key Findings
-
-
+## 🔍 Key Findings
 
 | Metric | Google | Facebook | Winner |
-
 |---|---|---|---|
+| Total Profit | $635M | $276M | Google 🏆 |
+| Average ROI | 9,541% | 4,685% | Google 🏆 |
+| Cost Per Acquisition | $0.74 | $2.09 | Google 🏆 |
+| Total Customers | 12.4M | 4.1M | Google 🏆 |
+| Budget Efficiency | $97.81/$1 | $46.67/$1 | Google 🏆 |
+| Revenue Per User (ARPU) | $50.96 | $71.03 | Facebook 🏆 |
+| Profit Per Customer | $51.04 | $67.76 | Facebook 🏆 |
+| $10K Budget Profit | $686,013 | $324,526 | Google 🏆 |
 
-| Total Profit | $635M | $276M | Google |
+**Final Score: Google 6/8 — Facebook 2/8**
 
-| Average ROI | 9,541% | 4,685% | Google |
+---
 
-| Cost Per Acquisition | $0.74 | $2.09 | Google |
+## 🗄️ SQL Analysis
 
-| Total Customers | 12.4M | 4.1M | Google |
+23 queries covering:
 
-| Budget Efficiency | $97.81/$1 | $46.67/$1 | Google |
+| Level | Techniques |
+|---|---|
+| Beginner | SELECT, WHERE, GROUP BY, ORDER BY, Aggregations |
+| Intermediate | CASE WHEN, Subqueries, HAVING, Multi-column GROUP BY |
+| Advanced | RANK(), ROW_NUMBER(), LAG(), NTILE(), SUM() OVER, CTEs |
 
-| Revenue Per User | $50.96 | $71.03 | Facebook |
+---
 
-| Profit Per Customer | $51.04 | $67.76 | Facebook |
+## 📈 EDA Charts
 
+| Chart | Insight |
+|---|---|
+| Total Profit by Platform | Google generates 2.3x more profit |
+| Average ROI by Platform | Google ROI is 2x higher |
+| Average CPA by Platform | Google is 2.8x cheaper per customer |
+| Total Customers Acquired | Google acquires 3x more customers |
+| Monthly Profit Trend | Google leads every single month |
+| ROI by Industry | Google wins in all 10 industries |
+| Budget vs Profit Scatter | Google trendline consistently higher |
+| ROI Distribution | Google has higher range and median |
+| Average ARPU | Facebook customers worth $20 more |
+| Correlation Heatmap | Customers drive profit most strongly |
 
+---
 
-\*\*Final Score: Google 6/8 | Facebook 2/8\*\*
+## 🏆 Final Recommendation
 
-
-
-\---
-
-
-
-\## Dashboard Preview
-
-
-
-\### Page 1 — Overview
-
-!\[Overview](dashboard\_overview.png)
-
-
-
-\### Page 2 — Deep Dive
-
-!\[Deep Dive](dashboard\_deepdive.png)
-
-
-
-\### Page 3 — Recommendation
-
-!\[Recommendation](dashboard\_recommendation.png)
-
-
-
-\---
-
-
-
-\## SQL Analysis
-
-23 queries written covering:
-
-\- Basic aggregations and filtering
-
-\- CASE WHEN logic
-
-\- Subqueries
-
-\- CTEs (Common Table Expressions)
-
-\- Window functions: RANK(), ROW\_NUMBER(), LAG(), NTILE(), SUM() OVER
-
-
-
-\---
-
-
-
-\## Final Recommendation
-
-> \*\*Google Ads is the recommended platform for fixed budgets.\*\*
-
-> Google acquires customers 2.8x cheaper ($0.74 vs $2.09 CPA),
-
-> delivers 2x higher ROI (9,541% vs 4,685%), and generates
-
-> $358M more total profit.
-
+> **For fixed budgets → Choose Google Ads**
 >
+> Google acquires customers 2.8x cheaper ($0.74 vs $2.09 CPA), delivers 2x higher ROI (9,541% vs 4,685%), and generates $358M more total profit. Every naira works harder on Google.
 
-> \*\*Facebook Ads is recommended for unlimited budgets\*\* due to
+> **For unlimited budgets → Choose Facebook Ads**
+>
+> Facebook has 3x larger audience reach and higher value customers ($71.03 vs $50.96 ARPU). At unlimited scale Facebook generates 4x more maximum profit.
 
-> its larger audience reach and higher value customers ($71 ARPU vs $51).
+**Suggested Budget Split: 70% Google Ads — 30% Facebook Ads**
 
+---
 
+## 👨‍💻 Author
 
-\---
+**Olowu Abraham Aduragbemi**
+IBM Certified Data Scientist & Data Analyst — Lagos, Nigeria
 
-
-
-\## Author
-
-\*\*Olowu Abraham Aduragbemi (Erii)\*\*
-
-IBM Certified Data Scientist \& Data Analyst
-
-Lagos, Nigeria
-
-
-
-\- Portfolio: \[ethminer001.github.io](https://ethminer001.github.io)
-
-\- GitHub: \[github.com/Ethminer001](https://github.com/Ethminer001)
-
+[![Portfolio](https://img.shields.io/badge/Portfolio-ethminer001.github.io-blue)](https://ethminer001.github.io)
+[![GitHub](https://img.shields.io/badge/GitHub-Ethminer001-black)](https://github.com/Ethminer001)
 ```
-
-
-
-\---
-
