@@ -139,7 +139,7 @@ Analyze 500 ad campaigns across Google and Facebook to answer one business quest
 ## 👨‍💻 Author
 
 **Olowu Abraham Aduragbemi**
-IBM Certified Data Scientist & Data Analyst — Lagos, Nigeria
+Data Analyst, Lagos, Nigeria
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ethminer001.github.io-blue)](https://ethminer001.github.io)
 [![GitHub](https://img.shields.io/badge/GitHub-Ethminer001-black)](https://github.com/Ethminer001)

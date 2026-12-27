@@ -2,7 +2,6 @@
 -- NIGERIAN FINTECH MARKETING CHANNEL ANALYSIS
 -- Google Ads vs Facebook Ads — SQL Analysis
 -- Written by: Olowu Abraham Aduragbemi
--- IBM Certified Data Scientist & Data Analyst
 -- =====================================================
 
 USE moniepoint_marketing;

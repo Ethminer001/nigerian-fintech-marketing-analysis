@@ -3,7 +3,6 @@ recommendation = """
    NIGERIAN FINTECH MARKETING CHANNEL ANALYSIS
    Final Recommendation Report
    Prepared by: Olowu Abraham Aduragbemi
-   IBM Certified Data Scientist & Data Analyst
    Date: March 2026
    Note: Independent portfolio project using synthetic data.
    Not affiliated with any company.
@@ -83,7 +82,6 @@ NEXT STEPS
 
 =============================================================
    Olowu Abraham Aduragbemi
-   IBM Certified Data Scientist and Data Analyst
    Portfolio: ethminer001.github.io
    GitHub: github.com/Ethminer001
 =============================================================
